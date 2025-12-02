@@ -1,8 +1,5 @@
 import React, { useState } from 'react'
-import Navbar from '../components/Navbar'
-import cacah from '../../public/images/cacah.png'
 import figmaLogo from '../../public/images/figma-logo.png'
-import rasio from '../../public/images/rasio.png'
 import projectData from '../data/ProjectData'
 
 const Project = () => { 
