@@ -10,10 +10,9 @@ const Router = () => {
     <BrowserRouter>
       <Navbar/>
         <Routes>
-            <Route path='/' element={<Mobile/>}/>
+            <Route path='/' element={<Home/>}/>
             <Route path='/project/design' element={<Project/>}/>
         </Routes>
-
     </BrowserRouter>
   )
 }
