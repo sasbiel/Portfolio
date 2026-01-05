@@ -13,7 +13,8 @@ import figmaLogo from '../../public/images/figma-logo.png'
 
 const Home = () => {
   return (
-    <div className='flex flex-col items-center lg:h-screen w-full bg-[radial-gradient(circle,#FFFFFF,#FEBEDD)]'>
+    <div id='home' className='flex flex-col items-center lg:h-screen w-full bg-[radial-gradient(circle,#FFFFFF,#FEBEDD)]'>
+      {/* dekstop */}
       <div className='lg:flex hidden flex-col justify-center items-center w-350 pt-[20vh]'>
         <img className='w-250 h-auto object-contain' src={bubble} alt="" />
         <div className='absolute flex flex-col w-180 mb-12 gap-4 flex-start text-white'>
@@ -21,10 +22,16 @@ const Home = () => {
           <p className='font-poppins-bold text-[32px]'>UI & UX Designer and <br />Front End Developer</p>
           <p className='font-poppins-medium text-[14px] w-150'>a System Informatics Network and Application student at SMKN 26 Jakarta. Passionate in creativity and love turning ideas into visual experiences, user experiences, and bringing it into reality in a website that everyone can use.</p>
         <div className='flex flex-row gap-4'>
-          <img className='w-[36px]' src={ig} alt="" />
-          <img className='w-[36px]' src={linkedin} alt="" />
-          <img className='w-[36px]' src={github} alt="" />
-          <img className='h-[36px]' src={cv} alt="" />
+          <a href='https://instagram.com/salsabila.sg' target="_blank" rel="noopener noreferrer">
+            <img className='w-[36px] duration-200 hover:-translate-y-1' src={ig} alt="" />
+          </a>
+          <a href='https://www.linkedin.com/in/salsabilasausan/' target="_blank" rel="noopener noreferrer">
+            <img className='w-[36px] duration-200 hover:-translate-y-1' src={linkedin} alt="" />
+          </a>
+          <a href='https://github.com/sasbiel' target="_blank" rel="noopener noreferrer">
+            <img className='w-[36px] duration-200 hover:-translate-y-1' src={github} alt="" />
+          </a>
+          {/* <img className='h-[36px] duration-200 hover:-translate-y-1' src={cv} alt="" /> */}
         </div>
         </div>
       </div>
@@ -33,18 +40,25 @@ const Home = () => {
       <img className='lg:flex hidden absolute w-35 h-auto object-contain left-25 bottom-22' src={js} alt="" />
       <img className='lg:flex hidden absolute w-38 h-auto object-contain right-120 top-18' src={vs} alt="" />
 
+      {/* mobile */}
       <div className='flex flex-col items-center w-full min-h-screen px-3 bg-[radial-gradient(circle,#FFFFFF,#FEBEDD)] pt-22'>
-        <div className='flex w-full h-40 mx-2 bg-gradient-to-b from-[#80C2FF] to-[#4E95CB] rounded-[20px] z-1'>
+        <div className='flex w-full h-40 mx-2 rounded-[20px] z-1 bg-linear-to-b from-[#4E95CB] to-[#80C2FF]'>
           <div className='flex flex-col h-40 ml-5 gap-1 justify-center'>
             <p className='text-[7px] font-poppins-semibold text-white'>Hi, I’m Salsabila Sausan</p>
             <p className='text-[12px] font-poppins-bold text-white'>UI & UX Designer and <br /> Front End Developer</p>
             <p className='text-[7px] font-poppins-medium text-white w-54'>a System Informatics Network and Application student at SMKN 26 Jakarta. Passionate in creativity and love turning ideas into visual experiences, user experiences, and bringing it into reality in a website that everyone can use.</p>
           <div className='flex flex-row gap-2 pt-2 items-center'>
-            <img className='w-5 h-auto object-contain' src={ig} alt="" />
-            <img className='w-5 h-auto object-contain' src={linkedin} alt="" />
-            <img className='w-5 h-auto object-contain' src={github} alt="" />
-            <img className='w-15 h-auto object-contain' src={cv} alt="" />
-          </div>
+            <a href='https://instagram.com/salsabila.sg' target="_blank" rel="noopener noreferrer">
+            <img className='w-5 h-auto object-contain duration-200 hover:-translate-y-0.5' src={ig} alt="" />
+            </a>
+            <a href='https://www.linkedin.com/in/salsabilasausan/' target="_blank" rel="noopener noreferrer">
+            <img className='w-5 h-auto object-contain duration-200 hover:-translate-y-0.5' src={linkedin} alt="" />
+            </a>
+            <a href='https://github.com/sasbiel' target="_blank" rel="noopener noreferrer">
+            <img className='w-5 h-auto object-contain duration-200 hover:-translate-y-0.5' src={github} alt="" />
+            </a>
+            {/* <img className='w-15 h-auto object-contain' src={cv} alt="" /> */}
+          </div> 
           </div>
           <img className='lg:hidden absolute w-48 -right-6 top-18' src={chara} alt="" />
           <img className='lg:hidden absolute w-17 left-29 top-14' src={figma} alt="" />
@@ -66,7 +80,26 @@ const Home = () => {
               </div>
             </div>
           ))}
+        </div>
 
+        <div id='contact'>
+          <div className='flex flex-col items-center gap-1.5 mb-5'>
+            <p className='text-[14px] font-poppins-bold text-white'>Let's Connnect!</p>
+            <div className='flex flex-row gap-4 justify-between'>
+            <div className='flex flex-row items-center gap-1'>
+              <img className='w-[24px] h-auto object-contain' src={ig} alt="" />
+              <a href='https://instagram.com/salsabila.sg' target="_blank" rel="noopener noreferrer" className='text-[9px] px-2 rounded-[12px] text-white font-poppins-semibold bg-gradient-to-b from-[#80C2FF] to-[#4E95CB] duration-200 hover:-translate-y-0.5'>@salsabila.sg</a>
+            </div>
+            <div className='flex flex-row items-center gap-1'>
+              <img className='w-[24px] h-auto object-contain' src={github} alt="" />
+              <a href='https://github.com/sasbiel' target="_blank" rel="noopener noreferrer" className='text-[9px] px-2 rounded-[12px] text-white font-poppins-semibold bg-gradient-to-b from-[#80C2FF] to-[#4E95CB] duration-200 hover:-translate-y-0.5'>sasbiel</a>
+            </div>
+            <div className='flex flex-row items-center gap-1'>
+              <img className='w-[24px] h-auto object-contain' src={linkedin} alt="" />
+              <a href='https://www.linkedin.com/in/salsabilasausan/' target="_blank" rel="noopener noreferrer" className='text-[9px] px-2 rounded-[12px] text-white font-poppins-semibold bg-gradient-to-b from-[#80C2FF] to-[#4E95CB] duration-200 hover:-translate-y-0.5'>salsabilasausan</a>
+            </div>
+            </div>
+          </div>
         </div>
     </div>
     </div>

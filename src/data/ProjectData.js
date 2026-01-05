@@ -187,7 +187,7 @@ const data = [
         Image: seasoria,
         FirstName: "Seasoria",
         LastName: "Website Design",
-        Category: "UI Design",
+        Category: "WebDev",
         Description: "Project PT. Solu Filantropi Teknologi"
     },
 ]

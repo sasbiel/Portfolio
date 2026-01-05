@@ -25,6 +25,10 @@
     src: url("../public/font/Poppins-Light.ttf");
 }
 
+::-webkit-scrollbar {
+  display: none;
+}
+
 html, body {
   overflow-x: hidden;
 }
@@ -37,12 +41,13 @@ body::-webkit-scrollbar {
 html {
   -ms-overflow-style: none;
   scrollbar-width: none;
+  scroll-behavior: smooth;
 }
+
 body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
-
 
 @theme default {
     --font-poppins-light: "poppins-light";

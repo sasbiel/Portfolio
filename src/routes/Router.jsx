@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Project from '../pages/Project'
 import Home from '../pages/home'
+import Contact from '../pages/Contact'
 
 const Router = () => {
   return (
@@ -11,6 +12,7 @@ const Router = () => {
         <Routes>
             <Route path='/' element={<Home/>}/>
             <Route path='/project/design' element={<Project/>}/>
+            <Route path='/contact' element={<Contact/>}/>
         </Routes>
 
     </BrowserRouter>
